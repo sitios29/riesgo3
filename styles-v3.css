@@ -1,0 +1,388 @@
+:root {
+    --bg-main: #0d1117;
+    --bg-card: #161b22;
+    --bg-inner: #21262d;
+    --bg-sidebar: #010409;
+    --accent: #d97706;          /* Dorado / Ámbar Financiero */
+    --accent-bright: #fbbf24;
+    --accent-glow: rgba(217, 119, 6, 0.15);
+    --text-primary: #f0f6fc;
+    --text-secondary: #8b949e;
+    --border-color: #30363d;
+    --border-highlight: #484f58;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    display: flex;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* Sidebar Navigation */
+.sidebar {
+    width: 260px;
+    background-color: var(--bg-sidebar);
+    border-right: 1px solid var(--border-color);
+    position: fixed;
+    height: 100vh;
+    overflow-y: auto;
+    z-index: 10;
+}
+
+.sidebar-header {
+    padding: 24px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.sidebar-header h2 {
+    color: var(--accent-bright);
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sidebar-nav ul {
+    list-style: none;
+    padding: 12px 0;
+}
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 24px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.sidebar-nav a:hover, .sidebar-nav a.active {
+    color: var(--accent-bright);
+    background-color: var(--accent-glow);
+    border-left: 3px solid var(--accent-bright);
+}
+
+/* Main Content Area */
+.main-content {
+    margin-left: 260px;
+    flex: 1;
+    padding: 35px 45px;
+    width: calc(100% - 260px);
+}
+
+.top-header h1 {
+    font-size: 2.1rem;
+    color: var(--text-primary);
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+    font-weight: 600;
+}
+
+/* Secciones Estilo Wiki */
+.wiki-section {
+    display: none;
+}
+
+.wiki-section.active {
+    display: block;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.wiki-section h2 {
+    color: var(--accent-bright);
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Cuadro de Información Principal */
+.info-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 32px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.info-card > p {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    margin-bottom: 16px;
+    line-height: 1.7;
+}
+
+.info-card > p:last-child {
+    margin-bottom: 0;
+}
+
+/* Layout Grid para secciones con imagen lateral */
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.grid-text-column p {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    margin-bottom: 16px;
+    line-height: 1.7;
+}
+
+.grid-text-column p:last-child {
+    margin-bottom: 0;
+}
+
+/* Cajas de Imágenes General */
+.image-box {
+    background: var(--bg-main);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-box img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+/* Ajustes de imágenes específicas */
+.vertical-infographic {
+    margin-top: 25px;
+    max-height: 520px;
+    display: flex;
+    justify-content: center;
+}
+
+.vertical-infographic img {
+    max-height: 480px;
+    width: auto;
+    object-fit: contain;
+}
+
+.center-image {
+    margin: 24px auto;
+    max-width: 650px;
+    max-height: 320px;
+}
+
+.center-image img {
+    max-height: 280px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Bloque Interno */
+.inner-block {
+    background-color: var(--bg-inner);
+    border: 1px solid var(--border-color);
+    border-left: 3px solid var(--accent-bright);
+    border-radius: 6px;
+    padding: 20px 24px;
+    margin: 20px 0;
+}
+
+.inner-block h3 {
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+/* Listas Estilizadas */
+.styled-list {
+    list-style: none;
+}
+
+.styled-list li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 10px;
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+.styled-list li:last-child {
+    margin-bottom: 0;
+}
+
+.styled-list li::before {
+    content: "◆";
+    color: var(--accent-bright);
+    font-size: 0.75rem;
+    position: absolute;
+    left: 4px;
+    top: 3px;
+}
+
+/* Botones e Interactividad de Variables */
+.variable-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 20px 0 16px 0;
+}
+
+.var-btn {
+    flex: 1;
+    min-width: 180px;
+    background-color: var(--bg-inner);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.var-btn:hover {
+    border-color: var(--accent-bright);
+    color: var(--text-primary);
+    background-color: var(--accent-glow);
+}
+
+.var-btn.active {
+    background-color: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent-bright);
+}
+
+.variable-card-container {
+    margin-top: 16px;
+}
+
+.var-card {
+    display: none;
+    background-color: var(--bg-inner);
+    padding: 24px;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+}
+
+.var-card.active {
+    display: block;
+}
+
+.var-card h3 {
+    color: var(--accent-bright);
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+/* Layout Pilares Basilea II */
+.pilares-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 20px 0;
+}
+
+.pilar-box {
+    background-color: var(--bg-inner);
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    transition: border-color 0.2s ease;
+}
+
+.pilar-box:hover {
+    border-color: var(--accent-bright);
+}
+
+.pilar-badge {
+    display: inline-block;
+    background-color: var(--accent-glow);
+    color: var(--accent-bright);
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 4px;
+    border: 1px solid rgba(251, 191, 36, 0.3);
+    margin-bottom: 10px;
+}
+
+.pilar-box h4 {
+    color: var(--text-primary);
+    margin-bottom: 8px;
+    font-size: 1.05rem;
+}
+
+.pilar-box p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+/* Cita Bibliográfica */
+.biblio {
+    background-color: var(--bg-inner);
+    border-left: 3px solid var(--accent-bright);
+    padding: 20px 24px;
+    border-radius: 0 6px 6px 0;
+}
+
+.quote-icon {
+    color: var(--accent-bright);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .grid-layout {
+        grid-template-columns: 1fr;
+    }
+    .pilares-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+    .var-btn {
+        min-width: 100%;
+    }
+}

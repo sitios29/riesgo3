@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiki: Modelos de Medición del Riesgo, Cobertura y Aplicación</title>
+    <link rel="stylesheet" href="styles-v3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navegación Lateral (Sidebar Wiki) -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h2><i class="fa-solid fa-book-bookmark"></i> Wiki Riesgo</h2>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#" class="nav-link active" data-target="introduccion"><i class="fa-solid fa-house"></i> Introducción</a></li>
+                <li><a href="#" class="nav-link" data-target="que-es-riesgo"><i class="fa-solid fa-triangle-exclamation"></i> ¿Qué es el riesgo?</a></li>
+                <li><a href="#" class="nav-link" data-target="credit-scoring"><i class="fa-solid fa-chart-line"></i> Credit Scoring</a></li>
+                <li><a href="#" class="nav-link" data-target="variables"><i class="fa-solid fa-sliders"></i> Tipos de Variables</a></li>
+                <li><a href="#" class="nav-link" data-target="modelo-logit"><i class="fa-solid fa-calculator"></i> Modelo Logit</a></li>
+                <li><a href="#" class="nav-link" data-target="cobertura"><i class="fa-solid fa-shield-halved"></i> Cobertura del Riesgo</a></li>
+                <li><a href="#" class="nav-link" data-target="basilea-ii"><i class="fa-solid fa-building-columns"></i> Basilea II</a></li>
+                <li><a href="#" class="nav-link" data-target="microfinanzas"><i class="fa-solid fa-hand-holding-dollar"></i> Microfinanzas</a></li>
+                <li><a href="#" class="nav-link" data-target="beneficios"><i class="fa-solid fa-circle-check"></i> Beneficios</a></li>
+                <li><a href="#" class="nav-link" data-target="limitaciones"><i class="fa-solid fa-circle-xmark"></i> Limitaciones</a></li>
+                <li><a href="#" class="nav-link" data-target="conclusiones"><i class="fa-solid fa-flag"></i> Conclusiones</a></li>
+                <li><a href="#" class="nav-link" data-target="referencias"><i class="fa-solid fa-quote-right"></i> Referencia</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Contenido Principal -->
+    <main class="main-content">
+        <header class="top-header">
+            <h1>Modelos de Medición del Riesgo, Cobertura y Aplicación</h1>
+        </header>
+
+        <article class="content">
+
+            <!-- Introducción -->
+            <section id="introduccion" class="wiki-section active">
+                <h2>Introducción</h2>
+                <div class="info-card">
+                    <p>Las instituciones financieras enfrentan diversos riesgos que pueden afectar su estabilidad y rentabilidad. Uno de los más importantes es el riesgo de crédito, entendido como la posibilidad de que un cliente incumpla con el pago de las obligaciones financieras adquiridas.</p>
+                    <p>Para reducir este riesgo, las entidades utilizan modelos estadísticos y matemáticos que permiten analizar la probabilidad de incumplimiento antes de aprobar un préstamo.</p>
+                    <p>El artículo "Un Modelo de Credit Scoring para instituciones de microfinanzas en el marco de Basilea II" analiza la aplicación de un modelo de Credit Scoring como herramienta para mejorar la evaluación del riesgo crediticio en las instituciones de microfinanzas. Este modelo busca optimizar la toma de decisiones mediante el análisis de información histórica de los clientes y el uso de técnicas estadísticas que permiten estimar la probabilidad de incumplimiento.</p>
+                </div>
+            </section>
+
+            <!-- ¿Qué es el riesgo de crédito? -->
+            <section id="que-es-riesgo" class="wiki-section">
+                <h2>¿Qué es el riesgo de crédito?</h2>
+                <div class="info-card grid-layout">
+                    <div class="grid-text-column">
+                        <p>El riesgo de crédito es la probabilidad de que un prestatario no cumpla con las obligaciones de pago adquiridas con una entidad financiera. Este riesgo representa uno de los principales desafíos para bancos e instituciones de microfinanzas, ya que afecta directamente su rentabilidad y estabilidad financiera.</p>
+                        <p>La adecuada medición del riesgo permite identificar clientes con mayor probabilidad de incumplimiento y establecer estrategias para minimizar pérdidas.</p>
+                    </div>
+                    <div class="image-box">
+                        <img src="imagenes/riesgo.jpg" alt="Riesgo del crédito">
+                    </div>
+                </div>
+            </section>
+
+            <!-- El modelo Credit Scoring -->
+            <section id="credit-scoring" class="wiki-section">
+                <h2>El modelo Credit Scoring</h2>
+                <div class="info-card">
+                    <p>El Credit Scoring es un modelo estadístico utilizado para estimar la probabilidad de incumplimiento de un solicitante de crédito. Su objetivo es apoyar la toma de decisiones mediante la asignación de una puntuación (score) basada en variables financieras, económicas y sociodemográficas. Esta puntuación refleja la probabilidad de que el cliente cumpla o incumpla con sus obligaciones financieras.</p>
+                    <p>Mientras mayor sea el puntaje obtenido, menor será el riesgo asociado al cliente; por el contrario, un puntaje bajo indica una mayor probabilidad de incumplimiento.</p>
+                    <p>Este modelo permite automatizar gran parte del proceso de evaluación crediticia y disminuir la dependencia de criterios subjetivos del analista financiero.</p>
+                    
+                    <div class="inner-block">
+                        <h3>Entre las principales características del Credit Scoring se encuentran:</h3>
+                        <ul class="styled-list">
+                            <li>Automatiza el proceso de evaluación crediticia.</li>
+                            <li>Reduce la subjetividad en la aprobación de créditos.</li>
+                            <li>Disminuye costos operativos.</li>
+                            <li>Permite clasificar a los clientes según su nivel de riesgo.</li>
+                            <li>Facilita decisiones rápidas y consistentes.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Variables utilizadas -->
+            <section id="variables" class="wiki-section">
+                <h2>Variables utilizadas</h2>
+                <div class="info-card">
+                    <p>Selecciona una categoría de variable para visualizar sus componentes:</p>
+                    
+                    <!-- Botones en una sola fila completa -->
+                    <div class="variable-buttons">
+                        <button class="var-btn active" data-target="v-personales"><i class="fa-solid fa-user"></i> Variables personales</button>
+                        <button class="var-btn" data-target="v-economicas"><i class="fa-solid fa-wallet"></i> Variables económicas</button>
+                        <button class="var-btn" data-target="v-laborales"><i class="fa-solid fa-briefcase"></i> Variables laborales</button>
+                        <button class="var-btn" data-target="v-financieras"><i class="fa-solid fa-chart-pie"></i> Variables financieras</button>
+                    </div>
+
+                    <!-- Contenedor dinámico de variables -->
+                    <div class="variable-card-container">
+                        <div id="v-personales" class="var-card active">
+                            <h3>Variables personales</h3>
+                            <ul class="styled-list">
+                                <li>Edad.</li>
+                                <li>Estado civil.</li>
+                                <li>Nivel educativo.</li>
+                                <li>Número de personas a cargo.</li>
+                                <li>Lugar de residencia.</li>
+                            </ul>
+                        </div>
+
+                        <div id="v-economicas" class="var-card">
+                            <h3>Variables económicas</h3>
+                            <p>Evalúan la capacidad financiera del cliente. Entre ellas se encuentran:</p>
+                            <ul class="styled-list">
+                                <li>Ingresos mensuales.</li>
+                                <li>Gastos fijos.</li>
+                                <li>Nivel de endeudamiento.</li>
+                                <li>Patrimonio.</li>
+                                <li>Capacidad de ahorro.</li>
+                            </ul>
+                        </div>
+
+                        <div id="v-laborales" class="var-card">
+                            <h3>Variables laborales</h3>
+                            <p>Permiten medir la estabilidad económica. Incluyen:</p>
+                            <ul class="styled-list">
+                                <li>Antigüedad laboral.</li>
+                                <li>Tipo de contrato.</li>
+                                <li>Actividad económica.</li>
+                                <li>Experiencia en el negocio.</li>
+                            </ul>
+                        </div>
+
+                        <div id="v-financieras" class="var-card">
+                            <h3>Variables financieras</h3>
+                            <p>Corresponden al comportamiento histórico del cliente. Ejemplos:</p>
+                            <ul class="styled-list">
+                                <li>Historial de pagos.</li>
+                                <li>Créditos anteriores.</li>
+                                <li>Retrasos en pagos.</li>
+                                <li>Número de préstamos vigentes.</li>
+                                <li>Monto solicitado.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Imagen vertical/infografía acomodada abajo de forma limpia y destacada -->
+                    <div class="image-box vertical-infographic">
+                        <img src="imagenes/variables.jpg" alt="Tipos de Datos Recopilados">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Modelo Logit -->
+            <section id="modelo-logit" class="wiki-section">
+                <h2>Modelo Logit</h2>
+                <div class="info-card">
+                    <p>El artículo destaca el uso del modelo Logit, ampliamente utilizado para estimar la probabilidad de que un cliente incumpla sus obligaciones financieras.</p>
+                    <p>Este modelo relaciona diversas variables independientes (edad, ingresos, historial, garantías, etc.) con una variable dependiente que representa el estado del crédito (cumplimiento o incumplimiento). Su principal función consiste en calcular la probabilidad de que un cliente incurra en mora.</p>
+                    
+                    <div class="image-box center-image">
+                        <img src="imagenes/logit.jpg" alt="Modelo Logit">
+                    </div>
+                    
+                    <div class="inner-block">
+                        <h3>Las ventajas del modelo Logit incluyen:</h3>
+                        <ul class="styled-list">
+                            <li>Genera probabilidades entre 0 y 1.</li>
+                            <li>Permite identificar cuáles variables tienen mayor influencia sobre el incumplimiento.</li>
+                            <li>Facilita la interpretación de los resultados.</li>
+                            <li>Presenta alta capacidad predictiva.</li>
+                            <li>Es ampliamente utilizado por entidades financieras y organismos reguladores.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cobertura del Riesgo -->
+            <section id="cobertura" class="wiki-section">
+                <h2>Cobertura del Riesgo</h2>
+                <div class="info-card">
+                    <p>La cobertura del riesgo comprende el conjunto de estrategias implementadas para reducir las pérdidas ocasionadas por el incumplimiento de los créditos.</p>
+                    <p>Las instituciones financieras utilizan diversas herramientas para protegerse, entre ellas:</p>
+                    
+                    <div class="inner-block">
+                        <ul class="styled-list">
+                            <li>Evaluación previa del cliente.</li>
+                            <li>Modelos de Credit Scoring.</li>
+                            <li>Diversificación de la cartera.</li>
+                            <li>Constitución de provisiones.</li>
+                            <li>Solicitud de garantías.</li>
+                            <li>Seguimiento permanente de los créditos.</li>
+                            <li>Políticas de recuperación de cartera.</li>
+                        </ul>
+                    </div>
+                    
+                    <p>Estas estrategias permiten disminuir el impacto financiero derivado de la mora y mejorar la estabilidad de la institución.</p>
+                </div>
+            </section>
+
+            <!-- Basilea II y la Gestión del Riesgo -->
+            <section id="basilea-ii" class="wiki-section">
+                <h2>Basilea II y la Gestión del Riesgo</h2>
+                <div class="info-card">
+                    <p>El estudio se desarrolla dentro del marco regulatorio de Basilea II, acuerdo internacional elaborado por el Comité de Supervisión Bancaria de Basilea con el propósito de fortalecer la estabilidad del sistema financiero mundial. Este acuerdo propone que las instituciones financieras desarrollen sistemas más precisos para medir y administrar sus riesgos.</p>
+                    
+                    <h3 style="margin-top: 20px;">Se fundamenta en tres pilares:</h3>
+                    <div class="pilares-grid">
+                        <div class="pilar-box">
+                            <div class="pilar-badge">Pilar 1</div>
+                            <h4>Requerimientos mínimos de capital</h4>
+                            <p>Las entidades deben mantener suficiente capital para cubrir pérdidas derivadas de riesgos de crédito, mercado y operación.</p>
+                        </div>
+                        <div class="pilar-box">
+                            <div class="pilar-badge">Pilar 2</div>
+                            <h4>Supervisión bancaria</h4>
+                            <p>Los organismos reguladores verifican que las instituciones implementen adecuados sistemas de administración del riesgo.</p>
+                        </div>
+                        <div class="pilar-box">
+                            <div class="pilar-badge">Pilar 3</div>
+                            <h4>Disciplina de mercado</h4>
+                            <p>Promueve la transparencia mediante la divulgación de información financiera que permita evaluar la solidez de las entidades.</p>
+                        </div>
+                    </div>
+
+                    <p>El artículo destaca que los modelos de Credit Scoring facilitan el cumplimiento de estos principios al ofrecer una medición objetiva y cuantificable del riesgo crediticio.</p>
+
+                    <div class="inner-block">
+                        <h3>Los principales objetivos de Basilea II son:</h3>
+                        <ul class="styled-list">
+                            <li>Mejorar la medición del riesgo.</li>
+                            <li>Determinar requerimientos mínimos de capital.</li>
+                            <li>Fortalecer la supervisión bancaria.</li>
+                            <li>Incrementar la transparencia financiera.</li>
+                            <li>Promover una adecuada gestión del riesgo crediticio.</li>
+                        </ul>
+                    </div>
+                    
+                    <p>En este contexto, los modelos de Credit Scoring constituyen una herramienta fundamental para cumplir con los estándares internacionales de administración del riesgo.</p>
+                </div>
+            </section>
+
+            <!-- Aplicación en Instituciones de Microfinanzas -->
+            <section id="microfinanzas" class="wiki-section">
+                <h2>Aplicación en Instituciones de Microfinanzas</h2>
+                <div class="info-card">
+                    <p>Las instituciones de microfinanzas atienden principalmente a personas y pequeñas empresas con acceso limitado al sistema financiero tradicional.</p>
+                    <p>En este sector, los modelos de medición del riesgo permiten:</p>
+                    
+                    <div class="inner-block">
+                        <ul class="styled-list">
+                            <li>Evaluar solicitantes con poca información financiera.</li>
+                            <li>Reducir la morosidad.</li>
+                            <li>Mejorar la calidad de la cartera.</li>
+                            <li>Optimizar la asignación de créditos.</li>
+                            <li>Incrementar la sostenibilidad financiera.</li>
+                            <li>Apoyar decisiones objetivas y rápidas.</li>
+                        </ul>
+                    </div>
+                    
+                    <p>El artículo demuestra que la implementación de modelos estadísticos mejora significativamente la capacidad predictiva sobre el incumplimiento de los clientes.</p>
+                </div>
+            </section>
+
+            <!-- Beneficios del Credit Scoring -->
+            <section id="beneficios" class="wiki-section">
+                <h2>Beneficios del Credit Scoring</h2>
+                <div class="info-card">
+                    <p>La utilización de modelos de Credit Scoring aporta múltiples beneficios:</p>
+                    
+                    <div class="inner-block">
+                        <ul class="styled-list">
+                            <li>Mayor precisión en la evaluación del riesgo.</li>
+                            <li>Disminución de pérdidas por incumplimiento.</li>
+                            <li>Reducción del tiempo de aprobación de créditos.</li>
+                            <li>Mejor administración de la cartera.</li>
+                            <li>Mayor eficiencia operativa.</li>
+                            <li>Mejor asignación del capital.</li>
+                            <li>Cumplimiento de estándares regulatorios internacionales.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Limitaciones -->
+            <section id="limitaciones" class="wiki-section">
+                <h2>Limitaciones</h2>
+                <div class="info-card">
+                    <p>A pesar de sus ventajas, estos modelos presentan algunas limitaciones:</p>
+                    
+                    <div class="inner-block">
+                        <ul class="styled-list">
+                            <li>Requieren bases de datos confiables y actualizadas.</li>
+                            <li>Deben recalibrarse periódicamente.</li>
+                            <li>No sustituyen completamente el juicio del analista.</li>
+                            <li>Cambios económicos pueden afectar la capacidad predictiva del modelo.</li>
+                            <li>La calidad de los resultados depende de la información disponible.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Conclusiones -->
+            <section id="conclusiones" class="wiki-section">
+                <h2>Conclusiones</h2>
+                <div class="info-card">
+                    <p>Los modelos de medición del riesgo constituyen herramientas esenciales para la administración del riesgo crediticio. El modelo de Credit Scoring, especialmente mediante regresión Logit, permite estimar la probabilidad de incumplimiento de los clientes y mejorar la toma de decisiones en instituciones financieras y de microfinanzas.</p>
+                    <p>La aplicación de estos modelos contribuye a reducir la morosidad, optimizar la gestión de la cartera y cumplir con las recomendaciones de Basilea II, fortaleciendo la estabilidad financiera de las entidades y promoviendo una administración más eficiente del riesgo.</p>
+                </div>
+            </section>
+
+            <!-- Referencia bibliográfica -->
+            <section id="referencias" class="wiki-section">
+                <h2>Referencia bibliográfica</h2>
+                <div class="info-card">
+                    <blockquote class="biblio">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p>Rayo Cantón, S., Lara Rubio, J., & Camino Blasco, D. (2010). Un Modelo de Credit Scoring para instituciones de microfinanzas en el marco de Basilea II. <em>Journal of Economics, Finance and Administrative Science</em>, 15(28), 89–124.</p>
+                    </blockquote>
+                </div>
+            </section>
+
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
